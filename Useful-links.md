@@ -1,2 +1,18 @@
-Eclipse JDT / AST:
+# Eclipse JDT / AST
 * [Abstract Syntax Tree (Eclipse Corner Article)](http://www.eclipse.org/articles/article.php?file=Article-JavaCodeManipulation_AST/index.html#sec-write-it-down)
+
+# Tools similar to AutoRefactor
+* [An attempt at removing duplicate code in C / C++ code bases](http://dspeyer.dyndns.org/autorefactor.pdf)
+* [clang-tidy](http://clang.llvm.org/extra/clang-tidy.html)
+* [gofix](http://blog.golang.org/introducing-gofix)
+* [LAMBDAFICATOR: Crossing the gap from imperative to functional programming through refactorings](http://refactoring.info/tools/LambdaFicator/)
+* [jDeodorant](http://java.uom.gr/~jdeodorant/index.php?option=com_content&view=category&layout=blog&id=30&Itemid=58)
+** Giri Panamoottil Krishnan, and Nikolaos Tsantalis, "Unification and Refactoring of Clones," IEEE CSMR-WCRE 2014 Software Evolution Week (CSMR-WCRE'2014), Antwerp, Belgium, February 3-7, 2014.
+
+# Bibliography
+* [Reconciling manual and automatic refactoring](http://www4.ncsu.edu/~xge/BeneFactor/reconcile.pdf)
+* [Interesting refactoring exercises](http://fr.slideshare.net/janevegeorge/automated-refactoring)
+* [Refactoring research homepage](http://refactoring.info/]
+* [Sixth ACM Workshop on Refactoring Tools](http://refactoring.info/WRT13/]
+* [Similar to my extract method: Maintaining Clones through Eclipse Refactoring Extensions](http://gray.cs.ua.edu/pubs/wrt-2009-robert.pdf)
+* Search for PDF: "Identification of extract method refactoring opportunities for the decomposition of methods"
