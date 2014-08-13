@@ -1,6 +1,10 @@
 # Eclipse JDT / AST
 * [Abstract Syntax Tree (Eclipse Corner Article)](http://www.eclipse.org/articles/article.php?file=Article-JavaCodeManipulation_AST/index.html#sec-write-it-down)
 
+# Misc
+* Interesting code for AutoRefactor to "fix"
+ * http://www.javaworld.com/article/2077609/core-java/try-finally-clauses-defined-and-demonstrated.html
+
 # Tools similar to AutoRefactor
 * [An attempt at removing duplicate code in C / C++ code bases](http://dspeyer.dyndns.org/autorefactor.pdf)
 * [clang-tidy](http://clang.llvm.org/extra/clang-tidy.html)
