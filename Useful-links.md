@@ -12,7 +12,7 @@
 # Bibliography
 * [Reconciling manual and automatic refactoring](http://www4.ncsu.edu/~xge/BeneFactor/reconcile.pdf)
 * [Interesting refactoring exercises](http://fr.slideshare.net/janevegeorge/automated-refactoring)
-* [Refactoring research homepage](http://refactoring.info]
-* [Sixth ACM Workshop on Refactoring Tools](http://refactoring.info/WRT13]
+* [Refactoring research homepage](http://refactoring.info)
+* [Sixth ACM Workshop on Refactoring Tools](http://refactoring.info/WRT13)
 * [Similar to my extract method: Maintaining Clones through Eclipse Refactoring Extensions](http://gray.cs.ua.edu/pubs/wrt-2009-robert.pdf)
 * Search for PDF: "Identification of extract method refactoring opportunities for the decomposition of methods"
