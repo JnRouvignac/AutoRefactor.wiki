@@ -1,6 +1,9 @@
 # Eclipse JDT / AST
 * [Abstract Syntax Tree (Eclipse Corner Article)](http://www.eclipse.org/articles/article.php?file=Article-JavaCodeManipulation_AST/index.html#sec-write-it-down)
-* [Eclipse CDT refactoring overview and internals](https://wiki.eclipse.org/images/b/be/PTPUserDev2012_Ruegg_Refactoring.pdf)
+* Description of how to implement refactorings with LTK [Unleashing the Power of Refactoring (Eclipse Corner Article)](www.eclipse.org/articles/article.php?file=Article-Unleashing-the-Power-of-Refactoring/index.html)
+* [Eclipse CDT refactoring overview and internals](https://wiki.eclipse.org/images/b/be/PTPUserDev2012_Ruegg_Refactoring.pdf) (including LTK)
+* [Eclipse Architecture and Patterns](http://wiki.ifs.hsr.ch/APF/files/10_Eclipse_Architecture_and_Patterns.pdf) (including LTK + comparison Eclipse 3.X code to e4 code)
+* [Navigating through JDT and LTK](http://people.clarkson.edu/~dhou/courses/EE564-s07/Eclipse-Refactoring.pdf)
 
 # Misc
 * Interesting code for AutoRefactor to "fix"
