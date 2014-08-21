@@ -1,6 +1,7 @@
 # Eclipse JDT / AST
 * [Abstract Syntax Tree (Eclipse Corner Article)](http://www.eclipse.org/articles/article.php?file=Article-JavaCodeManipulation_AST/index.html#sec-write-it-down)
-* [Excellent presentation about JDT, design decisions, hard to discover APIs and their usage](http://fr.slideshare.net/aupsy/how-to-train-the-jdt-dragon)
+* Excellent presentation about JDT, design decisions, hard to discover APIs and their usage
+ * [How To Train the JDT Dragon](http://fr.slideshare.net/aupsy/how-to-train-the-jdt-dragon)
 * Description of how to implement refactorings with LTK
  * [Unleashing the Power of Refactoring (Eclipse Corner Article)](www.eclipse.org/articles/article.php?file=Article-Unleashing-the-Power-of-Refactoring/index.html)
 * Describes LTK:
@@ -21,7 +22,7 @@
 * [LAMBDAFICATOR: Crossing the gap from imperative to functional programming through refactorings](http://refactoring.info/tools/LambdaFicator/)
 * [jDeodorant](http://java.uom.gr/~jdeodorant/index.php?option=com_content&view=category&layout=blog&id=30&Itemid=58)
  * Giri Panamoottil Krishnan, and Nikolaos Tsantalis, "Unification and Refactoring of Clones," IEEE CSMR-WCRE 2014 Software Evolution Week (CSMR-WCRE'2014), Antwerp, Belgium, February 3-7, 2014.
-* [Spartan Refactoring](https://bitbucket.org/alkhimey/spartanrefactoring) an Eclipse plugin that has the same goals as AutoRefactor but with a bit less features. Done by Artium Nihamkin.
+* [Spartan Refactoring](https://bitbucket.org/alkhimey/spartanrefactoring), an Eclipse plugin that has the same goals as AutoRefactor but with a bit less features. Done by Artium Nihamkin.
 
 # Bibliography
 * [Reconciling manual and automatic refactoring](http://www4.ncsu.edu/~xge/BeneFactor/reconcile.pdf)
