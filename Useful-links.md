@@ -21,6 +21,7 @@
 * [LAMBDAFICATOR: Crossing the gap from imperative to functional programming through refactorings](http://refactoring.info/tools/LambdaFicator/)
 * [jDeodorant](http://java.uom.gr/~jdeodorant/index.php?option=com_content&view=category&layout=blog&id=30&Itemid=58)
  * Giri Panamoottil Krishnan, and Nikolaos Tsantalis, "Unification and Refactoring of Clones," IEEE CSMR-WCRE 2014 Software Evolution Week (CSMR-WCRE'2014), Antwerp, Belgium, February 3-7, 2014.
+* [Spartan Refactoring](https://bitbucket.org/alkhimey/spartanrefactoring) an Eclipse plugin that has the same goals as AutoRefactor but with a bit less features. Done by Artium Nihamkin.
 
 # Bibliography
 * [Reconciling manual and automatic refactoring](http://www4.ncsu.edu/~xge/BeneFactor/reconcile.pdf)
