@@ -1,5 +1,6 @@
 # Eclipse JDT / AST
 * [Abstract Syntax Tree (Eclipse Corner Article)](http://www.eclipse.org/articles/article.php?file=Article-JavaCodeManipulation_AST/index.html#sec-write-it-down)
+* [Excellent presentation about JDT, design decisions, hard to discover APIs and their usage](http://fr.slideshare.net/aupsy/how-to-train-the-jdt-dragon)
 * Description of how to implement refactorings with LTK
  * [Unleashing the Power of Refactoring (Eclipse Corner Article)](www.eclipse.org/articles/article.php?file=Article-Unleashing-the-Power-of-Refactoring/index.html)
 * Describes LTK:
