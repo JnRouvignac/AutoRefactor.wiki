@@ -25,8 +25,8 @@
  * Giri Panamoottil Krishnan, and Nikolaos Tsantalis, "Unification and Refactoring of Clones," IEEE CSMR-WCRE 2014 Software Evolution Week (CSMR-WCRE'2014), Antwerp, Belgium, February 3-7, 2014.
 * Eclipse plugins for Java code:
  * [Spartan Refactoring](https://bitbucket.org/alkhimey/spartanrefactoring), an Eclipse plugin that has the same goals as AutoRefactor but with a bit less features. Done by [Artium Nihamkin](http://www.nihamkin.com).
- ** Based on [Spartan programming](http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Spartan_programming) by [Itay Maman](http://www.cs.technion.ac.il/~imaman/)
- ** Jeff Atwood speaks about [Spartan programming](http://blog.codinghorror.com/spartan-programming/) also in [Code smaller](http://blog.codinghorror.com/code-smaller/) and [The Best Code is No Code At All](http://blog.codinghorror.com/the-best-code-is-no-code-at-all/).
+  * Based on [Spartan programming](http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Spartan_programming) by [Itay Maman](http://www.cs.technion.ac.il/~imaman/)
+  * Jeff Atwood speaks about [Spartan programming](http://blog.codinghorror.com/spartan-programming/) also in [Code smaller](http://blog.codinghorror.com/code-smaller/) and [The Best Code is No Code At All](http://blog.codinghorror.com/the-best-code-is-no-code-at-all/).
  * The Unnecessary Code Detector: [UCDetector](http://www.ucdetector.org/), an Eclipse plugin that reduces visibility of fields, methods, types, etc. and can suggest when to use final for fields. Done by Johannes Neubauer
  * [Tane eclipse refactorings](http://www.stateofflow.com/projects/81/tane-eclipse-refactorings). Done by Lance Walton and Channing Walton.
 
