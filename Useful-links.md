@@ -23,6 +23,10 @@
 * [LAMBDAFICATOR: Crossing the gap from imperative to functional programming through refactorings](http://refactoring.info/tools/LambdaFicator/)
 * [jDeodorant](http://java.uom.gr/~jdeodorant/index.php?option=com_content&view=category&layout=blog&id=30&Itemid=58)
  * Giri Panamoottil Krishnan, and Nikolaos Tsantalis, "Unification and Refactoring of Clones," IEEE CSMR-WCRE 2014 Software Evolution Week (CSMR-WCRE'2014), Antwerp, Belgium, February 3-7, 2014.
+* [pfff](https://github.com/facebook/pfff) and [codemod](https://github.com/facebook/codemod)
+ * pfff is a set of tools and OCaml APIs to write program analysis, source code indexer, code visualizations, code navigations, or style-preserving source-to-source transformations such as refactorings on source code with support for many programming langages
+ * Codemod is a tool/library to assist you with large-scale codebase refactors that can be partially automated but still require human oversight and occasional intervention
+ * If I had found these tools, I may never have started AutoRefactor
 * Eclipse plugins for Java code:
  * [Spartan Refactoring](https://bitbucket.org/alkhimey/spartanrefactoring), an Eclipse plugin that has the same goals as AutoRefactor but with a bit less features. Done by [Artium Nihamkin](http://www.nihamkin.com).
   * Based on [Spartan programming](http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Spartan_programming) by [Itay Maman](http://www.cs.technion.ac.il/~imaman/)
