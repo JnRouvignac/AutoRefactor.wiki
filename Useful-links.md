@@ -34,6 +34,13 @@
  * The Unnecessary Code Detector: [UCDetector](http://www.ucdetector.org/), an Eclipse plugin that reduces visibility of fields, methods, types, etc. and can suggest when to use final for fields. Done by Johannes Neubauer
  * [Tane eclipse refactorings](http://www.stateofflow.com/projects/81/tane-eclipse-refactorings). Done by Lance Walton and Channing Walton.
 
+# Inspiring practices for writing more readable code
+The following books/articles/videos are inspiring, I do not say all recommendations must absolutely be followed, but many things are looking right:
+* _Clean Code: A Handbook of Agile Software Craftsmanship_, by [Robert C. Martin, alias Uncle Bob](https://en.wikipedia.org/wiki/Robert_Cecil_Martin)
+* _Object Calisthenics_, 9 steps to better software design today, by Jeff Bay
+* [_Seven Ineffective Coding Habits of Many Programmers_](http://vimeo.com/97329157), [Kevlin Henney](https://en.wikipedia.org/wiki/Kevlin_Henney)
+* [Spartan programming](http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Spartan_programming) by [Itay Maman](http://www.cs.technion.ac.il/~imaman/)
+
 # Bibliography
 * [Reconciling manual and automatic refactoring](http://www4.ncsu.edu/~xge/BeneFactor/reconcile.pdf)
 * [Interesting refactoring exercises](http://fr.slideshare.net/janevegeorge/automated-refactoring)
