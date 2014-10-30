@@ -15,23 +15,25 @@
 * Interesting codes for AutoRefactor to "fix"
  * http://www.javaworld.com/article/2077609/core-java/try-finally-clauses-defined-and-demonstrated.html
  * http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/SendAnEmail_case_study
+* Interesting list of Legacy APIs for AutoRefactor to "fix":
+ * https://github.com/andrewgaul/modernizer-maven-plugin/blob/master/src/main/resources/modernizer.xml
 
 # Tools similar to AutoRefactor
 * [An attempt at removing duplicate code in C / C++ code bases](http://dspeyer.dyndns.org/autorefactor.pdf)
 * [clang-tidy](http://clang.llvm.org/extra/clang-tidy.html)
 * [gofix](http://blog.golang.org/introducing-gofix)
 * [LAMBDAFICATOR: Crossing the gap from imperative to functional programming through refactorings](http://refactoring.info/tools/LambdaFicator/)
-* [jDeodorant](http://java.uom.gr/~jdeodorant/index.php?option=com_content&view=category&layout=blog&id=30&Itemid=58)
- * Giri Panamoottil Krishnan, and Nikolaos Tsantalis, "Unification and Refactoring of Clones," IEEE CSMR-WCRE 2014 Software Evolution Week (CSMR-WCRE'2014), Antwerp, Belgium, February 3-7, 2014.
 * pfff and Codemod
  * [pfff](https://github.com/facebook/pfff) is a set of tools and OCaml APIs to write program analysis, source code indexer, code visualizations, code navigations, or style-preserving source-to-source transformations such as refactorings on source code with support for many programming langages
  * [Codemod](https://github.com/facebook/codemod) is a tool/library to assist you with large-scale codebase refactors that can be partially automated but still require human oversight and occasional intervention
  * If I had found these tools, I may never have started AutoRefactor
 * Eclipse plugins for Java code:
- * [Spartan Refactoring](https://bitbucket.org/alkhimey/spartanrefactoring), an Eclipse plugin that has the same goals as AutoRefactor but with a bit less features. Done by [Artium Nihamkin](http://www.nihamkin.com).
-  * Based on [Spartan programming](http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Spartan_programming) by [Itay Maman](http://www.cs.technion.ac.il/~imaman/)
-  * Jeff Atwood speaks about [Spartan programming](http://blog.codinghorror.com/spartan-programming/) also in [Code smaller](http://blog.codinghorror.com/code-smaller/) and [The Best Code is No Code At All](http://blog.codinghorror.com/the-best-code-is-no-code-at-all/).
  * The Unnecessary Code Detector: [UCDetector](http://www.ucdetector.org/), an Eclipse plugin that reduces visibility of fields, methods, types, etc. and can suggest when to use final for fields. Done by Johannes Neubauer
+ * [jDeodorant](http://java.uom.gr/~jdeodorant/index.php?option=com_content&view=category&layout=blog&id=30&Itemid=58)
+   * Giri Panamoottil Krishnan, and Nikolaos Tsantalis, "Unification and Refactoring of Clones," IEEE CSMR-WCRE 2014 Software Evolution Week (CSMR-WCRE'2014), Antwerp, Belgium, February 3-7, 2014.
+ * [Spartan Refactoring](https://bitbucket.org/alkhimey/spartanrefactoring), an Eclipse plugin that has the same goals as AutoRefactor but with a bit less features. Done by [Artium Nihamkin](http://www.nihamkin.com).
+   * Based on [Spartan programming](http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Spartan_programming) by [Itay Maman](http://www.cs.technion.ac.il/~imaman/)
+    * Jeff Atwood speaks about [Spartan programming](http://blog.codinghorror.com/spartan-programming/) also in [Code smaller](http://blog.codinghorror.com/code-smaller/) and [The Best Code is No Code At All](http://blog.codinghorror.com/the-best-code-is-no-code-at-all/).
  * [Tane eclipse refactorings](http://www.stateofflow.com/projects/81/tane-eclipse-refactorings). Done by Lance Walton and Channing Walton.
 
 # Inspiring practices for writing more readable code
