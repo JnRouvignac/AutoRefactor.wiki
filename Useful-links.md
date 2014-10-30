@@ -38,6 +38,7 @@
 
 # Inspiring practices for writing more readable code
 The following books/articles/videos are inspiring, I do not say all recommendations must absolutely be followed, but many things are looking right:
+* _Refactoring: Improving the Design of Existing Code_, by [Martin Fowler](http://en.wikipedia.org/wiki/Martin_Fowler)
 * _Clean Code: A Handbook of Agile Software Craftsmanship_, by [Robert C. Martin, alias Uncle Bob](https://en.wikipedia.org/wiki/Robert_Cecil_Martin)
 * _Object Calisthenics_, 9 steps to better software design today, by Jeff Bay
 * [_Seven Ineffective Coding Habits of Many Programmers_](http://vimeo.com/97329157), [Kevlin Henney](https://en.wikipedia.org/wiki/Kevlin_Henney)
