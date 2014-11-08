@@ -36,6 +36,11 @@
     * Jeff Atwood speaks about [Spartan programming](http://blog.codinghorror.com/spartan-programming/) also in [Code smaller](http://blog.codinghorror.com/code-smaller/) and [The Best Code is No Code At All](http://blog.codinghorror.com/the-best-code-is-no-code-at-all/).
  * [Tane eclipse refactorings](http://www.stateofflow.com/projects/81/tane-eclipse-refactorings). Done by Lance Walton and Channing Walton.
 
+# How to write AutoRefactor tools for other languages
+* C/C++: Eclipse CDT,  clang
+* Python: https://docs.python.org/2/library/ast.html
+* JavaScript: Eclipse JSDT
+
 # Inspiring practices for writing more readable code
 The following books/articles/videos are inspiring, I do not say all recommendations must absolutely be followed, but many things are looking right:
 * _Refactoring: Improving the Design of Existing Code_, by [Martin Fowler](http://en.wikipedia.org/wiki/Martin_Fowler)
