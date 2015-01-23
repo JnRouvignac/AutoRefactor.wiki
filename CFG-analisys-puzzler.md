@@ -1,3 +1,6 @@
+## try-finally clauses defined and demonstrated
+http://www.javaworld.com/article/2077609/core-java/try-finally-clauses-defined-and-demonstrated.html
+
 ## Infinite loop 1
 ```java
 while  (true) {
@@ -8,7 +11,7 @@ while  (true) {
     }
 }
 ```
-## only one iteration
+## Only one iteration
 ```java
 while  (true) {
     try {
