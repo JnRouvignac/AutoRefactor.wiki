@@ -12,9 +12,7 @@
  * [Eclipse Refactoring](http://people.clarkson.edu/~dhou/courses/EE564-s07/Eclipse-Refactoring.pdf)
 
 # Misc
-* Interesting codes for AutoRefactor to "fix"
- * http://www.javaworld.com/article/2077609/core-java/try-finally-clauses-defined-and-demonstrated.html
- * http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/SendAnEmail_case_study
+* [[CFG analysis puzzlers]]
 * Interesting list of Legacy APIs for AutoRefactor to "fix":
  * https://github.com/andrewgaul/modernizer-maven-plugin/blob/master/src/main/resources/modernizer.xml
 
