@@ -1,5 +1,7 @@
 # Eclipse JDT / AST
-* [Abstract Syntax Tree (Eclipse Corner Article)](http://www.eclipse.org/articles/article.php?file=Article-JavaCodeManipulation_AST/index.html#sec-write-it-down)
+* [Abstract Syntax Tree (Eclipse Corner Article)](http://www.eclipse.org/articles/article.php?file=Article-JavaCodeManipulation_AST/index.html)
+ * [JDT Core > Manipulating Java code](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Fguide%2Fjdt_api_manip.htm)
+ * [Plugging into the workbench > plugin.xml > org.eclipse.ui.menus](http://help.eclipse.org/indigo/index.jsp?topic=/org.eclipse.platform.doc.isv/guide/workbench_cmd_menus.htm)
 * Excellent presentation about JDT, design decisions, hard to discover APIs and their usage
  * [How To Train the JDT Dragon](http://fr.slideshare.net/aupsy/how-to-train-the-jdt-dragon)
 * Description of how to implement refactorings with LTK
