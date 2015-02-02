@@ -1,3 +1,3 @@
 * `org.eclipse.jface.text.IDocumentExtension4.startRewriteSession(DocumentRewriteSessionType)`
-* `org.eclipse.jface.text.Position` and `org.eclipse.jdt.core.dom.rewrite.ASTRewrite.track(ASTNode node)`
-* `org.eclipse.core.runtime.jobs.JobGroup`, see [bug 432049](https://bugs.eclipse.org/bugs/show_bug.cgi?id=432049)
+* `org.eclipse.jface.text.Position` and `org.eclipse.jdt.core.dom.rewrite.ASTRewrite.track(ASTNode node)` for [issue #28](https://github.com/JnRouvignac/AutoRefactor/issues/28)
+* `org.eclipse.core.runtime.jobs.JobGroup`, see [bug 432049](https://bugs.eclipse.org/bugs/show_bug.cgi?id=432049) for [issue #107](https://github.com/JnRouvignac/AutoRefactor/issues/107)
