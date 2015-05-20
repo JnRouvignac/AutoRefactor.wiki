@@ -5,9 +5,9 @@
 * Excellent presentation about JDT, design decisions, hard to discover APIs and their usage
  * [How To Train the JDT Dragon](http://fr.slideshare.net/aupsy/how-to-train-the-jdt-dragon)
 * Description of how to implement refactorings with LTK
- * [Unleashing the Power of Refactoring (Eclipse Corner Article)](www.eclipse.org/articles/article.php?file=Article-Unleashing-the-Power-of-Refactoring/index.html)
+ * [Unleashing the Power of Refactoring (Eclipse Corner Article)](http://www.eclipse.org/articles/article.php?file=Article-Unleashing-the-Power-of-Refactoring/index.html)
 * Describes LTK:
- * [Eclipse CDT refactoring overview and internals](https://wiki.eclipse.org/images/b/be/PTPUserDev2012_Ruegg_Refactoring.pdf)
+ * [Eclipse CDT refactoring overview and internals](http://wiki.eclipse.org/images/b/be/PTPUserDev2012_Ruegg_Refactoring.pdf)
 * Describes LTK + explains transition from Eclipse 3.X code to e4 code
  * [Eclipse Architecture and Patterns](http://wiki.ifs.hsr.ch/APF/files/10_Eclipse_Architecture_and_Patterns.pdf)
 * Navigating through JDT and LTK code base
@@ -16,7 +16,7 @@
 # Misc
 * [[CFG analysis puzzlers]]
 * Interesting list of Legacy APIs for AutoRefactor to "fix":
- * https://github.com/andrewgaul/modernizer-maven-plugin/blob/master/src/main/resources/modernizer.xml
+ * [modernizer-maven-plugin](https://github.com/andrewgaul/modernizer-maven-plugin/blob/master/src/main/resources/modernizer.xml)
 
 # Tools similar to AutoRefactor
 * [An attempt at removing duplicate code in C / C++ code bases](http://dspeyer.dyndns.org/autorefactor.pdf)
