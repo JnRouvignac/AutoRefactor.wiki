@@ -1,0 +1,18 @@
+# Why refactoring code?
+
+TODO
+
+# Why using AutoRefactor?
+
+TODO
+
+# How to be confident I will not introduce regressions?
+
+1. Manual code review.
+The developer is responsible for the changes he commits. So it is highly recommended he reviews all the changes before committing them.
+1. Unit tests/Functional tests.
+Unit and functional tests maintain high confidence that the software keep doing what it was supposed to do.
+1. Make smaller commits.
+Make single purpose commits. With refactoring commits touching many files, only commit one type of refactoring at a time. Use the "Choose refactoring" menu option.
+Commit changes in smaller chunks. The size of a chunk should be the size you would be comfortable to deal with if a regression occurred.
+If you do all this, and a regression occurs, then you can bisect the revisions and quickly converge to the commit causing problem. Then you either fix it or revert it. Tools to bisect exist for git ([git-bisect](http://git-scm.com/docs/git-bisect)), Mercurial ([hg bisect](https://mercurial.selenic.com/wiki/BisectExtension)), Subversion ([svn-bisect](http://search.cpan.org/dist/App-SVN-Bisect/bin/svn-bisect)), etc.
