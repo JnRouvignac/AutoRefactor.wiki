@@ -29,3 +29,11 @@ Indeed. Do not wait for a tool to do that :)
 If you're up for the organizational/managerial challenges, then go for it.
 AutoRefactor is only a solution to a purely technical when the problem is not organizational/managerial, when you do not want to address the later or when you are unsure.
 It's just a help that free up time for you to think about bigger problems. It ensures you can quickly fix these pesky details and think more about the bigger picture.
+
+# It does not do X
+
+You have found something AutoRefactor should do? Feel free to [create an issue](https://github.com/JnRouvignac/AutoRefactor/issues/new) describing what you would like. Be ready to interact with the team.
+
+# I want X now!
+
+Patches welcome! Fork the project and start hacking! You can also join the discussion on gitter.
