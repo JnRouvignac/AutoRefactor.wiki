@@ -17,8 +17,15 @@ Make single purpose commits. With refactoring commits touching many files, only 
 Commit changes in smaller chunks. The size of a chunk should be the size you would be comfortable to deal with if a regression occurred.
 If you do all this, and a regression occurs, then you can bisect the revisions and quickly converge to the commit causing problem. Then you either fix it or revert it. Tools to bisect exist for git ([git-bisect](http://git-scm.com/docs/git-bisect)), Mercurial ([hg bisect](https://mercurial.selenic.com/wiki/BisectExtension)), Subversion ([svn-bisect](http://search.cpan.org/dist/App-SVN-Bisect/bin/svn-bisect)), etc.
 
-# It will make be harder to backport changes
+# It will make it harder to backport changes
 
 It could. However, consider what it means to not refactor the software: it makes it harder for any future maintenance on trunk, or any future branches.
 Instead, return on investment for refactoring right now is huge in the longer term.
 Additionally, refactoring code can help understand what the code is doing, hence clarifying what the code on older branches is doing.
+
+# It is not addressing the organizational/managerial problem
+
+Indeed. Do not wait for a tool to do that :)
+If you're up for the organizational/managerial challenges, then go for it.
+AutoRefactor is only a solution to a purely technical when the problem is not organizational/managerial, when you do not want to address the later or when you are unsure.
+It's just a help that free up time for you to think about bigger problems. It ensures you can quickly fix these pesky details and think more about the bigger picture.
