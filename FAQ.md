@@ -1,6 +1,6 @@
 # Why refactoring code?
 
-TODO
+[SourceMaking has got a very good explanation](https://sourcemaking.com/refactoring/when-should-you-refactor)
 
 # Why using AutoRefactor?
 
