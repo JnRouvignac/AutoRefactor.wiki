@@ -1,8 +1,7 @@
 This page holds a checklist that every refactoring rules must follow for providing good quality:
 
 * documentation
- * name
- * description
-
+** name
+** description
 * code
- * they must be automatically enabled only when applicable. For example an API may only be available for Java > 1.5
+** they must be automatically enabled only when applicable. For example an API may only be available for Java > 1.5
