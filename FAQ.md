@@ -17,6 +17,12 @@ Make single purpose commits. With refactoring commits touching many files, only 
 Commit changes in smaller chunks. The size of a chunk should be the size you would be comfortable to deal with if a regression occurred.
 If you do all this, and a regression occurs, then you can bisect the revisions and quickly converge to the commit causing problem. Then you either fix it or revert it. Tools to bisect exist for git ([git-bisect](http://git-scm.com/docs/git-bisect)), Mercurial ([hg bisect](https://mercurial.selenic.com/wiki/BisectExtension)), Subversion ([svn-bisect](http://search.cpan.org/dist/App-SVN-Bisect/bin/svn-bisect)), etc.
 
+# I disagree with a change made by AutoRefactor
+
+This is well possible. Despite trying to remove all false positives, some can have slipped through. You can file a bug if you think some refactoring is wrong.
+
+Alternatively, maybe thinking differently can help. For example, refactoring rules like "collapse if statement" can produce complex conditions. Is it possible to extract methods with sensible names to break down the complex condition into more meaningful ones? More than likely, there are comments around that could give clues on how to name these methods.
+
 # It will make it harder to backport changes
 
 It could. However, consider what it means to not refactor the software: it makes it harder for any future maintenance on trunk, or any future branches.
