@@ -88,7 +88,7 @@ Drag to your running Eclipse workspace to install AutoRefactor: ![Drag to your r
 
 ##### nightly (maybe unstable)
 
-For more adventurous users, nightlies (potentially unstable) are available at "_[http://autorefactor.org/nightly/]_".
+For more adventurous users, nightlies (potentially unstable) are available at "_http://autorefactor.org/nightly/_".
 
 ## Contribute
 
