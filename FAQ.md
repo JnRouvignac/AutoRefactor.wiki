@@ -6,6 +6,10 @@ SourceMaking has written a very good [introduction to refactoring](https://sourc
 
 TODO
 
+Code style: One step beyond formatting: make the code look even more familiar.
+
+Optimizing compilers provide many benefits for code execution. The JVM's JIT is particularly good at optimizing running code. However, when it comes to the source code, an optimizing compiler does not help developers with maintaining large code bases which have evolved a lot. A lot of cruft accumulates after several years which is part of [technical debt](https://en.m.wikipedia.org/wiki/Technical_debt). AutoRefactor aims at applying techniques commonly found in optimizing compilers to the source code.
+
 # How to be confident it will not introduce regressions?
 
 1. Manual code review.
