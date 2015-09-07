@@ -128,13 +128,14 @@ Please contact me if you would like to sponsor a feature.
     * JavaScript via the [Eclipse JSDT DOM](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.wst.jsdt.doc%2Freference%2Fapi%2Forg%2Feclipse%2Fwst%2Fjsdt%2Fcore%2Fpackage-summary.html)
     * Go like [`gofix`](http://golang.org/cmd/go/#hdr-Run_go_tool_fix_on_packages)
     * Python via the [`ast.NodeTransformer`](https://docs.python.org/3.4/library/ast.html#ast.NodeTransformer) class
+    * C#: Consider contributing to [SonarLint for Visual Studio](http://vs.sonarlint.org/) which provides automatic fixes for rule violations
 
 ## Links
 
 #### Tools
 
 * [Eclipse Java development tools (JDT)][17], the base for this plugin
-* [UCDetector: Unnecessary Code Detector][18], eclipse plugin that finds unnecessary (dead) public java code; suggests to the reduce visibility of methods, fields, classes; and make fields final. It offers to fix the reported issues in a batch mode.
+* [UCDetector: Unnecessary Code Detector](http://www.ucdetector.org), eclipse plugin that finds unnecessary (dead) public java code; suggests to the reduce visibility of methods, fields, classes; and make fields final. It offers to fix the reported issues in a batch mode.
 * [FindBugs™][2] and [fb-contrib™][19], bytecode-based software flaw finder for Java programs
 * [Checkstyle][3], coding conventions checker for Java programs
 * [PMD][4], source-based software flaw finder for Java programs
@@ -178,7 +179,6 @@ Oracle and Java are registered trademarks of Oracle and/or its affiliates. Other
 [15]: https://marketplace.eclipse.org/sites/all/themes/solstice/_themes/solstice_marketplace/public/images/btn-install.png
 [16]: https://github.com/JnRouvignac/AutoRefactor/blob/master/CONTRIBUTING.md
 [17]: http://www.eclipse.org/jdt/
-[18]: http://www.ucdetector.org/
 [19]: http://fb-contrib.sourceforge.net
 [20]: http://walkmod.com/
 [21]: http://coccinelle.lip6.fr/
