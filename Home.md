@@ -79,7 +79,7 @@ Drag to your running Eclipse workspace to install AutoRefactor: ![Drag to your r
 * Go to `Menu` > `Help` > `Install New Software...`
 * Click the `Add...` button on the right
 * Enter "_AutoRefactor Releases_" in the `Name` field
-* Enter "__" in the `Location` field
+* Enter "_http://autorefactor.org/releases/_" in the `Location` field
 * Select `Programming Languages` > `AutoRefactor`
 * Click the `Next >` button at the bottom
 * Click the `Next >` button at the bottom
@@ -118,6 +118,16 @@ Please contact me if you would like to sponsor a feature.
 * Contribute new refactorings
 
 #### Ideas
+
+* Turn refactorings into proper [Eclipse extension points](http://help.eclipse.org/helios/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Freference%2Fextension-points%2Findex.html): [cleanups, save actions](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Fguide%2Fjdt_api_contributing_a_cleanup.htm) or quick fixes
+* [Pick an issue on GitHub](https://github.com/JnRouvignac/AutoRefactor/issues)
+* Develop automatic refactoring for other languages:
+    * C/C++ via the [Eclipse CDT DOM](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.cdt.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcdt%2Fcore%2Fdom%2Fast%2Fpackage-summary.html) or via [clang](http://clang.llvm.org/)
+        * Note: [LLVM](http://llvm.org/) project provides [clang-modernize](http://clang.llvm.org/extra/clang-modernize.html) to refactor codebases to use modern constructs allowed by the much improved [C++11](http://en.wikipedia.org/wiki/C%2B%2B11) and [clang-tidy](http://clang.llvm.org/extra/clang-tidy.html) to detect and fix issues in C++ code bases.
+    * PHP via the [Eclipse PDT DOM](http://eclipsesourcecode.appspot.com/jsrcs/org.eclipse.php.internal.core.compiler.ast.nodes.package.html)
+    * JavaScript via the [Eclipse JSDT DOM](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.wst.jsdt.doc%2Freference%2Fapi%2Forg%2Feclipse%2Fwst%2Fjsdt%2Fcore%2Fpackage-summary.html)
+    * Go like [`gofix`](http://golang.org/cmd/go/#hdr-Run_go_tool_fix_on_packages)
+    * Python via the [`ast.NodeTransformer`](https://docs.python.org/3.4/library/ast.html#ast.NodeTransformer) class
 
 ## Links
 
