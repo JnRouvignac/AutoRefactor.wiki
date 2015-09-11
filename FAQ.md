@@ -6,13 +6,14 @@ SourceMaking has written a very good [introduction to refactoring](https://sourc
 
 TODO
 
-Code style: One step beyond formatting: make the code look even more familiar.
+* Code style exist to ensure code looks consistent across an entire project. This eases readability by ensuring developers find the same style everywhere: indentation, formatting, position of braces, all these contribute to the code style.
+AutoRefactor goes one step beyond formatting: it makes the code look even more familiar by ensuring code structures are consistently written in the same, clean way.
 
-Optimizing compilers provide many benefits for code execution. The JVM's JIT is particularly good at optimizing running code. However, when it comes to the source code, an optimizing compiler does not help developers with maintaining large code bases which have evolved a lot. A lot of cruft accumulates after several years which is part of [technical debt](https://en.m.wikipedia.org/wiki/Technical_debt). AutoRefactor aims at applying techniques commonly found in optimizing compilers to the source code.
+* Optimizing compilers provide many benefits for code execution. The JVM's JIT is particularly good at optimizing running code. However, when it comes to the source code, an optimizing compiler does not help developers with maintaining large code bases with a rich history and a long evolution. A lot of cruft accumulates after several years; which is known as [technical debt](https://en.m.wikipedia.org/wiki/Technical_debt). AutoRefactor aims at using techniques commonly found in optimizing compilers, and applying them to the source code with the goal to simplify the burden of maintaining software.
 
 # How to be confident it will not introduce regressions?
 
-1. Manual code review.
+1. Manual code reviews.
 The developer is responsible for the changes he commits. So it is highly recommended he reviews all the changes before committing them.
 1. Unit tests/Functional tests.
 Unit and functional tests maintain high confidence that the software keep doing what it was supposed to do.
@@ -25,7 +26,7 @@ If you do all this, and a regression occurs, then you can bisect the revisions a
 
 This is well possible. Despite trying to remove all false positives, some can have slipped through. You can file a bug if you think some refactoring is wrong.
 
-Alternatively, maybe thinking differently can help. For example, refactoring rules like "collapse if statement" can produce complex conditions. Is it possible to extract methods with sensible names to break down the complex condition into more meaningful ones? More than likely, there are comments around that could give clues on how to name these methods.
+AutoRefactor is opinionated and subjective in the way it refactors code. If you disagree with one particular refactoring rule, maybe thinking differently can help. For example, refactoring rules like "collapse if statement" can produce complex conditions. Is it possible to extract methods with sensible names to break down the complex condition into more meaningful ones? More than likely, there are comments around that could give clues on how to name such methods.
 
 # It will make it harder to backport changes
 
@@ -37,7 +38,7 @@ Additionally, refactoring code can help understand what the code is doing, hence
 
 Indeed. Do not wait for a tool to do that :)
 If you're up for the organizational/managerial challenges, then go for it.
-AutoRefactor is only a solution to a purely technical when the problem is not organizational/managerial, when you do not want to address the later or when you are unsure.
+AutoRefactor is only a solution for purely technical problems, when the problem is not organizational/managerial, when you do not want to address the later or when you are unsure.
 It's just a help that free up time for you to think about bigger problems. It ensures you can quickly fix these pesky details and think more about the bigger picture.
 
 # It does not do X
