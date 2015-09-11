@@ -30,7 +30,7 @@ AutoRefactor is opinionated and subjective in the way it refactors code. If you 
 
 # It will make it harder to backport changes
 
-It could. However, consider what it means to not refactor the software: it makes it harder for any future maintenance on trunk, or any future branches.
+It could. However, consider what it means to not refactor the software: it makes it harder for any future maintenance on trunk/master, or any future branches.
 Instead, return on investment for refactoring right now is huge in the longer term.
 Additionally, refactoring code can help understand what the code is doing, hence clarifying what the code on older branches is doing.
 
