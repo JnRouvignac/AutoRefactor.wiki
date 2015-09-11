@@ -47,4 +47,4 @@ You have found something AutoRefactor should do? Feel free to [create an issue](
 
 # I want X now!
 
-Patches welcome! Fork the project and start hacking! You can also join the discussion on gitter.
+Pull requests are welcome! Fork the project and start hacking! You can also join the discussion on gitter.
