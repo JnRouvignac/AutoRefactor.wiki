@@ -4,8 +4,10 @@ Interesting codes for AutoRefactor to ``fix'' or analyze correctly
 
 * http://www.javaworld.com/article/2077609/core-java/try-finally-clauses-defined-and-demonstrated.html[Try-finally clauses defined and demonstrated]
 * http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/SendAnEmail_case_study[Spartan programming - SendAnEmail case study]
-* https://www.parleys.com/talk/the-unpuzzling-kotlin-bringing-clarity-your-code[The Unpuzzling Kotlin: Bringing Clarity to Your Code] by Svetlana Isakova and Aleksei Sedunov
-* http://www.javapuzzlers.com[Java puzzlers, Traps, Pitfalls, and Corner Cases] ny Joshua Bloch and Neal Gafter
+* https://www.parleys.com/talk/the-unpuzzling-kotlin-bringing-clarity-your-code[The Unpuzzling Kotlin: Bringing Clarity to Your Code]
+by Svetlana Isakova and Aleksei Sedunov
+* http://www.javapuzzlers.com[Java puzzlers, Traps, Pitfalls, and Corner Cases]
+by Joshua Bloch and Neal Gafter
 
 [[code-samples]]
 Code samples
