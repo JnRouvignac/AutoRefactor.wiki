@@ -6,10 +6,10 @@ SourceMaking has written a very good [introduction to refactoring](https://sourc
 
 TODO
 
-* Code style exist to ensure code looks consistent across an entire project. This eases readability by ensuring developers find the same style everywhere: indentation, formatting, position of braces, all these contribute to the code style.
-AutoRefactor goes one step beyond formatting: it makes the code look even more familiar by ensuring code structures are consistently written in the same, clean way.
-
-* Optimizing compilers provide many benefits for code execution. The JVM's JIT is particularly good at optimizing running code. However, when it comes to the source code, an optimizing compiler does not help developers with maintaining large code bases with a rich history and a long evolution. A lot of cruft accumulates after several years; which is known as [technical debt](https://en.m.wikipedia.org/wiki/Technical_debt). AutoRefactor aims at using techniques commonly found in [optimizing compilers](https://en.m.wikipedia.org/wiki/Optimizing_compiler), and applying them to the source code with the goal to simplify the burden of maintaining software.
+* AutoRefactor goes one step beyond formatting: it makes the code look even more familiar by ensuring code structures are consistently written in the same, clean way.
+ * Code style exist to ensure code looks consistent across an entire project. This eases readability by ensuring developers find the same style everywhere: indentation, formatting, position of braces, all these contribute to the code style.
+* AutoRefactor aims at using techniques commonly found in [optimizing compilers](https://en.m.wikipedia.org/wiki/Optimizing_compiler), and applying them to the source code with the goal to simplify the burden of maintaining software.
+ * Optimizing compilers provide many benefits for code execution. The JVM's JIT is particularly good at optimizing running code. However, when it comes to the source code, an optimizing compiler does not help developers with maintaining large code bases with a rich history and a long evolution. A lot of cruft accumulates after several years; which is known as [technical debt](https://en.m.wikipedia.org/wiki/Technical_debt). 
 
 # How to be confident it will not introduce regressions?
 
