@@ -1,8 +1,15 @@
-This page holds a checklist that every refactoring rules must follow for providing good quality:
+This page holds a checklist that every refactoring rules
+must follow for providing good quality:
 
-* documentation
-** name
-** description
-* code
-** test suite with sample code before refactoring and sample code after refactoring
-** they must be automatically enabled only when applicable. For example an API may only be available for Java > 1.5
+Documentation
+-------------
+
+* Name
+* Description
+
+Code
+----
+* Test suite with sample code before refactoring
+and sample code after refactoring
+* They must be automatically enabled only when applicable.
+For example an API may only be available for Java > 1.5
