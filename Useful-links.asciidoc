@@ -1,3 +1,5 @@
+:ext-relative: {outfilesuffix}
+
 [[eclipse-jdt-ast]]
 Eclipse JDT / AST
 -----------------
@@ -27,7 +29,7 @@ Refactoring]
 Misc
 ----
 
-* <<CFG analysis puzzlers>>
+* link:../CFG-analysis-puzzlers[CFG analysis puzzlers]
 * Interesting list of Legacy APIs for AutoRefactor to ``fix'':
 ** https://github.com/andrewgaul/modernizer-maven-plugin/blob/master/src/main/resources/modernizer.xml[modernizer-maven-plugin]
 
