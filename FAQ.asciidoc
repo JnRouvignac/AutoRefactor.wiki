@@ -86,6 +86,12 @@ when you are unsure.
 It’s just a help that free up time for you to think about bigger problems.
 It ensures you can quickly fix these pesky details and think more about the bigger picture.
 
+[[can-autorefactor-be-used-in-intellij-or-netbeans]]
+Can AutoRefactor be used in IntelliJ or Netbeans?
+-------------------------------------------------
+
+TODO
+
 [[it-does-not-do-x]]
 It does not do X
 ----------------
