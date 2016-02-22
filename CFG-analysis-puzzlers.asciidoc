@@ -8,6 +8,7 @@ Interesting codes for AutoRefactor to ``fix'' or analyze correctly
 by Svetlana Isakova and Aleksei Sedunov
 * http://www.javapuzzlers.com[Java puzzlers, Traps, Pitfalls, and Corner Cases]
 by Joshua Bloch and Neal Gafter
+* http://www.ctmmc.net/conditional-expressions[Code That Made Me Cry - Java ternary operator and numbers]
 
 [[code-samples]]
 Code samples
