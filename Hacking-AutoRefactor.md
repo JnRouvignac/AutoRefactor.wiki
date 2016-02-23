@@ -11,11 +11,16 @@ To submit pull requests, you must have a github account, so start by creating on
     1. and select `Eclipse PDE Plug-in Developer Resources 3.11.1.v20150904-0345` and `Eclipse Plug-in Development Environment 3.11.1.v20150904-0345`
   1. Then click the `Next >`, `Next >` buttons and then `Finish`
   1. Then restart Eclipse once asked to
+1. Install the [Tycho Configurator Plugin](TODO) into your Eclipse installation:
+  1. `Windows` menu > `Preferences`
+  1. In the opening window: unfold `Maven` > `Discovery`, then click the `Open Catalog` button
+    1. In the opening window: type "tycho" in the `Find` field
+    1. Select "Tycho Configurator", and click the `Finish` button
 
 # Get the source code
 1. Fork the project on github
 
-## git clone the source code
+## retrieve the source code (git clone)
 1. `Window` menu > `Perspective` > `Open Perspective` > `Other...`
   1. Select `Git` in the dialog and click `OK` button
   1. Then select `Clone a git repository`
@@ -26,29 +31,21 @@ To submit pull requests, you must have a github account, so start by creating on
     1. Make a note of the `Destination` `Directory`, and click the `Finish` button
 
 ## Create Eclipse projects
-1. Open a command line prompt
-  1. Go to the destination directory of the git clone
-  1. then run `mvn clean install`
-  1. then run `mvn eclipse:eclipse`
-1. Go back to Eclipse
-  1. In the `Package Explorer` view, right-click, then select `Import...`
-  1. Then in the opening dialog, select `General` > `Existing Projects into Workspace`
+1. In the `Package Explorer` view, right-click, then select `Import...`
+  1. Then in the opening dialog, select `Maven` > `Existing Maven Projects`
   1. Then click `Next >` button
   1. Then click `Browse` button and select the directory where you cloned the git repository
+  1. Then click `Finish`
 
-
-
-
-
-1. In the `Package Explorer` view, right-click, then select `Import...`
-1. Then in the opening dialog, select `Maven` > `Existing Maven Projects`
-1. Then click `Next >` button
-1. Then click `Browse` button and select the directory where you cloned the git repository
-1. Then unselect `/pom.`
-
-
-
+# Hack (with unit tests)
 
 You can run tests by:
 * Running ```mvn clean install```
-* Or running JUnit tests directly from Eclipse
+* Or running JUnit tests directly from Eclipse:
+  * `RefactoringRulesTest` tests each refactoring rule in isolation
+  * `AllRefactoringRulesTest` tests all refactoring rules together
+  1. Open either file, then right-click > `Run As` > `Run Configurations...`
+    1. In the opening dialog, right-click `JUnit Plug-in Test` > `New`
+    1. then select the `Main` tab, then in `Program to Run`, select `Run an application`, and in the drop-down, select `[No Application] - Headless Mode`
+    1. then click the `Apply` button, and click the `Run` button
+    1. The JUnit view should appear, and the test run should be green
