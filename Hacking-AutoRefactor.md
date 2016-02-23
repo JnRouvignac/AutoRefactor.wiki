@@ -20,7 +20,7 @@ To submit pull requests, you must have a github account, so start by creating on
 # Get the source code
 1. Fork the project on github
 
-## retrieve the source code (git clone)
+## Retrieve the source code (git clone)
 1. `Window` menu > `Perspective` > `Open Perspective` > `Other...`
   1. Select `Git` in the dialog and click `OK` button
   1. Then select `Clone a git repository`
