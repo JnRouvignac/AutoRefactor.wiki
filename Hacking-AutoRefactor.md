@@ -37,7 +37,13 @@ To submit pull requests, you must have a github account, so start by creating on
   1. Then click `Browse` button and select the directory where you cloned the git repository
   1. Then click `Finish`
 
-# Hack (with unit tests)
+# Hack
+
+## With unit tests
+
+You should prefer coding unit tests because:
+* it is by far the fastest code/compile/run/debug cycle
+* it provides good code coverage, thus reducing possibilities of regressions
 
 You can run tests by:
 * Running ```mvn clean install```
@@ -49,3 +55,9 @@ You can run tests by:
     1. then select the `Main` tab, then in `Program to Run`, select `Run an application`, and in the drop-down, select `[No Application] - Headless Mode`
     1. then click the `Apply` button, and click the `Run` button
     1. The JUnit view should appear, and the test run should be green
+
+## Run Eclipse with your changes
+
+1. `Run` menu > `Debug Configurations...`
+1. then right-click on `Eclipse Application`, then `New`
+1. type "AutoRefactor" in the `Name` field, click `Apply` button, then click `Debug` button
