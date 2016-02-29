@@ -9,6 +9,7 @@ To submit pull requests, you must have a github account, so start by creating on
   1. In the opening window: `Work with:` select: `The Eclipse Project Updates - http://download.eclipse.org/eclipse/updates/4.5`
     1. Unfold `Eclipse Plugin Development Tools`, and select `Eclipse PDE Plug-in Developer Resources` and `Eclipse Plug-in Development Environment`
     1. Unfold `Eclipse Java Development Tools`, and select `Eclipse JDT Plug-in Developer Resources`
+    1. Unfold `Eclipse Platform SDK`, and select `Eclipse Platform SDK`
   1. Then click the `Next >`, `Next >` buttons and then `Finish`
   1. Then restart Eclipse once asked to
 1. Install the [Tycho Configurator Plugin](TODO) into your Eclipse installation:
