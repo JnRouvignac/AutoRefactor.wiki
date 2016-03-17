@@ -64,9 +64,8 @@ but with a bit less features. Done by http://www.nihamkin.com[Artium Nihamkin].
 http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Spartan_programming[Spartan programming]
 by http://www.cs.technion.ac.il/~imaman/[Itay Maman]
 *** Jeff Atwood speaks about http://blog.codinghorror.com/spartan-programming/[Spartan programming]
-also in http://blog.codinghorror.com/code-smaller/[Code smaller]
+also in http://blog.codinghorror.com/code-smaller/[Code smaller] and http://blog.codinghorror.com/the-best-code-is-no-code-at-all/[The Best Code is No Code At All].
 ** https://www.spartan.org.il[Spartan Refactoring] another Eclipse plugin that has the same goals as AutoRefactor
-and http://blog.codinghorror.com/the-best-code-is-no-code-at-all/[The Best Code is No Code At All].
 ** http://www.stateofflow.com/projects/81/tane-eclipse-refactorings[Tane eclipse refactorings],
 by Lance Walton and Channing Walton.
 
