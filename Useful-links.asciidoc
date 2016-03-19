@@ -35,6 +35,8 @@ Misc
 Tools similar to AutoRefactor
 -----------------------------
 
+* https://www.spartan.org.il[Spartan Refactoring],
+an Eclipse plugin that applies the principles of Spartan programming to your Java source code (updated: March 2016)
 * http://dspeyer.dyndns.org/autorefactor.pdf[An attempt
 at removing duplicate code in C / C++ code bases]
 * http://clang.llvm.org/extra/clang-tidy.html[clang-tidy]
@@ -57,9 +59,6 @@ and can suggest when to use final for fields. Done by Johannes Neubauer
 ** http://java.uom.gr/~jdeodorant/index.php?option=com_content&view=category&layout=blog&id=30&Itemid=58[jDeodorant]
 *** Giri Panamoottil Krishnan, and Nikolaos Tsantalis, ``Unification and Refactoring of Clones'',
 IEEE CSMR-WCRE 2014 Software Evolution Week(CSMR-WCRE’2014), Antwerp, Belgium, February 3-7, 2014.
-** https://bitbucket.org/alkhimey/spartanrefactoring[Spartan Refactoring],
-an Eclipse plugin that has the same goals as AutoRefactor
-but with a bit less features. Done by http://www.nihamkin.com[Artium Nihamkin].
 *** Based on
 http://ssdl-wiki.cs.technion.ac.il/wiki/index.php/Spartan_programming[Spartan programming]
 by http://www.cs.technion.ac.il/~imaman/[Itay Maman]
