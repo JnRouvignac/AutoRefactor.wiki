@@ -9,7 +9,7 @@ Documentation
 
 Code
 ----
-* Test suite with sample code before refactoring
-and sample code after refactoring
-* They must be automatically enabled only when applicable.
+* Test suite with sample code before refactoring (`https://github.com/JnRouvignac/AutoRefactor/tree/master/samples/src/test/java/org/autorefactor/refactoring/rules/samples_in[samples_in]`)
+and sample code after refactoring (`https://github.com/JnRouvignac/AutoRefactor/tree/master/samples/src/test/java/org/autorefactor/refactoring/rules/samples_out[samples_out]`)
+* The refactoring rules must be automatically enabled only when applicable.
 For example an API may only be available for Java > 1.5
