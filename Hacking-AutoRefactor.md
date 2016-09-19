@@ -50,7 +50,9 @@ You can run tests by:
 * Running ```mvn clean install```
 * Or running JUnit tests directly from Eclipse:
   * `RefactoringRulesTest` tests each refactoring rule in isolation
+     * Put the class of the refactoring rule you are working with in the `WHITELIST` field
   * `AllRefactoringRulesTest` tests all refactoring rules together
+     * Put the name of the refactoring rule test you are working with in the `WHITELIST` field
   1. Open either file, then right-click > `Run As` > `Run Configurations...`
     1. In the opening dialog, right-click `JUnit Plug-in Test` > `New`
     1. then select the `Main` tab, then in `Program to Run`, select `Run an application`, and in the drop-down, select `[No Application] - Headless Mode`
