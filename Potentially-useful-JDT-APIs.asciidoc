@@ -17,3 +17,12 @@ IDocumentUndoManager manager = DocumentUndoManagerRegistry.getDocumentUndoManage
 manager.beginCompoundChange();
 edit.apply(document);
 manager.endCompoundChange();
+* Insert empty line, or insert comments from the `ASTRewriter` (see http://www.programcreek.com/2012/06/insert-blank-lines-to-source-code-by-using-eclipse-jdt/[1] and http://www.programcreek.com/2012/06/add-comments-by-using-eclipse-jdt-astrewrite/[2]):
+[source,java]
+Statement commentPlaceHolder = (Statement)
+    rewriter.createStringPlaceholder("//mycomment", ASTNode.EMPTY_STATEMENT);
+listRewrite.insertFirst(commentPlaceHolder, null);
+//notice here, we just create a string placeholder, and string is simply empty
+Statement emptyLinePlaceHolder = (Statement)
+    rewriter.createStringPlaceholder("", ASTNode.EMPTY_STATEMENT);
+listRewrite.insertFirst(emptyLinePlaceHolder, null)
