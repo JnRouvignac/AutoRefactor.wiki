@@ -26,3 +26,4 @@ listRewrite.insertFirst(commentPlaceHolder, null);
 Statement emptyLinePlaceHolder = (Statement)
     rewriter.createStringPlaceholder("", ASTNode.EMPTY_STATEMENT);
 listRewrite.insertFirst(emptyLinePlaceHolder, null)
+* More at http://www.programcreek.com/2011/01/best-java-development-tooling-jdt-and-astparser-tutorials[programcreek.com]?
