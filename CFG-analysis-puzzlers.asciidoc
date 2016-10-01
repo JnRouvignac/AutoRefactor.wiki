@@ -9,6 +9,7 @@ by Svetlana Isakova and Aleksei Sedunov
 * http://www.javapuzzlers.com[Java puzzlers, Traps, Pitfalls, and Corner Cases]
 by Joshua Bloch and Neal Gafter
 * http://www.ctmmc.net/conditional-expressions[Code That Made Me Cry - Java ternary operator and numbers]
+* https://mobile.twitter.com/PeterLawrey/status/781891606341443584[+= operator and automatic casting]
 
 [[code-samples]]
 Code samples
