@@ -12,7 +12,7 @@ To submit pull requests, you must have a github account, so start by creating on
     1. Unfold `Eclipse Platform SDK`, and select `Eclipse Platform SDK`
   1. Then click the `Next >`, `Next >` buttons and then `Finish`
   1. Then restart Eclipse once asked to
-1. Install the [Tycho Configurator Plugin](TODO) into your Eclipse installation:
+1. Install the [Tycho Configurator Plugin](https://github.com/tesla/m2eclipse-tycho) into your Eclipse installation:
   1. `Windows` menu > `Preferences`
   1. In the opening window: unfold `Maven` > `Discovery`, then click the `Open Catalog` button
     1. In the opening window: type "tycho" in the `Find` field
