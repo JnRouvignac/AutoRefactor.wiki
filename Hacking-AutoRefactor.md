@@ -37,6 +37,20 @@ To submit pull requests, you must have a github account, so start by creating on
     1. Then click `Next >` button
     1. Then click `Browse` button and select the directory where you cloned the git repository
     1. Then click `Finish`
+1. Adapt the files to your Eclipse
+    1. In /AutoRefactor/pom.xml, using Eclipse Oxygen for example, change this :
+    ```
+    -      <id>Indigo</id>
+    -      <layout>p2</layout>
+    -      <url>http://download.eclipse.org/eclipse/updates/3.7</url>
+    +      <id>Oxygen</id>
+    +      <url>http://download.eclipse.org/eclipse/releases/oxygen</url>
+    ```
+    1. In MANIFEST.MF, using Eclipse Oxygen for example, change this :
+    ```
+    - org.eclipse.jdt.core;bundle-version="3.7.1",
+    + org.eclipse.jdt.core;bundle-version="3.12.3",
+    ```
 
 # Hack
 
