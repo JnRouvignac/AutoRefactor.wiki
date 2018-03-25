@@ -62,7 +62,7 @@ From now on, a developer can run the whole suite of refactorings without being o
 
 ## News
 
-### 2015-03-23 - v1.0.0 is out!
+### 2017-09-29 - v1.1.0 is out!
 
 Many refactoring rules based on pattern matching are part of the release. Give it a try!
 
@@ -160,7 +160,7 @@ by Donald Knuth
 
 Oracle and Java are registered trademarks of Oracle and/or its affiliates. Other names may be trademarks of their respective owners.
 
-![Creative Commons Attribution-ShareAlike 3.0 logo][24] This website is (C) 2013-2014 The AutoRefactor project and is licensed under the terms of the [Creative Commons Attribution-ShareAlike 3.0][25]
+![Creative Commons Attribution-ShareAlike 3.0 logo][24] This website is (C) 2013-2018 The AutoRefactor project and is licensed under the terms of the [Creative Commons Attribution-ShareAlike 3.0][25]
 
 [1]: http://www.sonarqube.org
 [2]: http://findbugs.sourceforge.net
