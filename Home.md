@@ -62,9 +62,9 @@ From now on, a developer can run the whole suite of refactorings without being o
 
 ## News
 
-### 2017-09-29 - v1.1.0 is out!
+### 2018-06-30 - v1.2.0 is out!
 
-Many refactoring rules based on pattern matching are part of the release. Give it a try!
+Now AutoRefactor supports Java 5 -> Java 8 (not Java 9). AutoRefactor runs on Eclipse Mars and above.
 
 ## Install
 
