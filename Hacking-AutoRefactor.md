@@ -3,6 +3,7 @@ To submit pull requests, you must have a github account, so start by creating on
 
 # Setup Eclipse
 
+1. Download and install JDK 8 (not higher)
 1. [Download Eclipse](https://www.eclipse.org/downloads/packages/) and install it
 1. Install the [Plugin Development Environment (PDE)](https://www.eclipse.org/pde/) and the resources for [Java Development Tools (JDT) development](https://www.eclipse.org/jdt/) into your Eclipse installation:
     1. `Help` menu > `Install New Software...`
