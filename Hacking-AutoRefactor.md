@@ -52,6 +52,10 @@ To submit pull requests, you must have a github account, so start by creating on
     - org.eclipse.jdt.core;bundle-version="3.7.1",
     + org.eclipse.jdt.core;bundle-version="3.12.3",
     ```
+## Advices
+To save time and not being disturbed by the CheckStyle rules, you should configure some save actions:
+1. Window -> Preferences -> Java -> Editor -> Save actions -> Perform the selected actions on save -> Additional actions -> Remove trailing white space on all lines
+1. Window -> Preferences -> Java -> Code style -> Formatter -> Edit -> Indentation -> Tab policy -> Spaces only
 
 # Hack
 
