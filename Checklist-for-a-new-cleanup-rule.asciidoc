@@ -1,0 +1,18 @@
+This page holds a checklist that every refactoring rules
+must follow for providing good quality:
+
+Documentation
+-------------
+
+* Name
+* Description
+
+Code
+----
+* Create test examples with:
+** sample code _before refactoring_ (`https://github.com/JnRouvignac/AutoRefactor/tree/master/samples/src/test/java/org/autorefactor/jdt/internal/ui/fix/samples_in[samples_in]`)
+** sample code _after refactoring_ (`https://github.com/JnRouvignac/AutoRefactor/tree/master/samples/src/test/java/org/autorefactor/jdt/internal/ui/fix/samples_out[samples_out]`)
+* Create the new refactoring rule under https://github.com/JnRouvignac/AutoRefactor/tree/master/plugin/src/main/java/org/autorefactor/jdt/internal/ui/fix[org.autorefactor.jdt.internal.ui.fix]
+** enable it by adding it to https://github.com/JnRouvignac/AutoRefactor/blob/master/plugin/src/main/java/org/autorefactor/jdt/internal/ui/fix/AllCleanUpRules.java[AllCleanUpRules.getAllCleanUpRules()]
+** The refactoring rules must be automatically enabled only when applicable.
+For example an API may only be available for Java > 1.5
