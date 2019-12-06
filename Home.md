@@ -2,8 +2,9 @@
 
 # Automatically refactor entire code bases!
 
-## About
+**AutoRefactor is no longer planned to be released, it is planned to be [merged in Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=551614). So update your Eclipse or install the development version of AutoRefactor.**
 
+## About
 The AutoRefactor project delivers free software that automatically refactor code bases.
 
 The aim is to fix language/API usage in order to deliver smaller, more maintainable and more expressive code bases.
@@ -19,7 +20,7 @@ I decided I had spent too much time on manually doing these changes, so I tried 
 [Software rots][6], particularly if the developers in charge do not care enough. Software has to be nurtured like a [garden][7]. Other causes for software rot are:
 
 * developers lack of knowledge of the language in use and its features/idioms
-* developers habits coming from other languages (Any C programmers around?)
+* developers habits coming from other languages (any C programmers around?)
 * new language features get added, but the code base lags behind
 * incomplete automatic changes are applied
 * short deadlines, lack of investment in the software, lack of stakeholder support for reducing the technical debt
@@ -36,6 +37,39 @@ I decided I had spent too much time on manually doing these changes, so I tried 
 Look at the [samples][8] showcasing each refactorings available in AutoRefactor.  
 The samples are extracted from the unit tests suite.
 
+## Install
+
+### The development version
+
+AutoRefactor release is outdated so the current dev state is the best solution:
+
+1. Download [org.autorefactor.plugin.ui-1.3.0-SNAPSHOT.jar.txt](https://github.com/JnRouvignac/AutoRefactor/files/3895582/org.autorefactor.plugin.ui-1.3.0-SNAPSHOT.jar.txt) and [org.autorefactor.plugin-1.3.0-SNAPSHOT.jar.txt](https://github.com/JnRouvignac/AutoRefactor/files/3895583/org.autorefactor.plugin-1.3.0-SNAPSHOT.jar.txt)
+1. Remove the `.txt` extension
+1. Put the files in your `eclipse/dropins` folder
+1. Launch Eclipse
+
+### From the Eclipse marketplace
+
+Drag to your running Eclipse workspace to install AutoRefactor: ![Drag to your running Eclipse workspace to install AutoRefactor][15]
+
+### From AutoRefactor update site
+
+#### stable release
+
+* Go to `Menu` > `Help` > `Install New Software...`
+* Click the `Add...` button on the right
+* Enter "_AutoRefactor Releases_" in the `Name` field
+* Enter "_http://autorefactor.org/releases/_" in the `Location` field
+* Select `Programming Languages` > `AutoRefactor`
+* Click the `Next >` button at the bottom
+* Click the `Next >` button at the bottom
+* Accept the terms of the license agreement
+* Click the `Finish` button at the bottom.
+
+#### nightly (maybe unstable)
+
+For more adventurous users, nightlies (potentially unstable) are available at "_http://autorefactor.org/nightly/_".
+
 ## Usage
 
 There are several ways to use AutoRefactor:
@@ -51,44 +85,33 @@ You can see which changes have been applied in the "[Git Perspective][9]" (git) 
 
 ### Best practices
 
+#### Choose the right moment
+* Wait for the frozen zones
+* Prefer the beginning of coding iteration
+* Cleanup the code before a review or a test
+
+#### Cleanup the right code
+* Start to cleanup test code
+* Continue the cleanup on code well covered by tests
+
+#### Do the right commits
+* Commit the cleanup results in separate commits
+* Do not merge automatic cleanups and handy cleanups
+
+#### Choose the right rules
+* Start to cleanup with the less dangerous rules; avoid the rules with "may change the behavior" in their description
+* Run the remaining rules; as most of the code has been cleaned up, it becomes easy to review
+* Reapply all the rules as some cleanups can become available after the previous cleanups
+
 Developers are responsible for what they commit.
 
 Since _[each commit should have a single purpose][12]_, it is recommended to _separate_ code refactorings from features/bug fixes, and commit them separately from each other. See Martin Fowler's [Preparatory refactoring][13] from [Workflows of Refactoring][14].
-
-#### How to do mass refactorings?
-
-The suggested approach is to run only one refactoring rule at a time to do single purpose commits. Once the refactoring rule has finished running, do a pre-commit code review to check all the changes are approved by the developer. Commit the change, then move on to run the next refactoring rule and start the same process until all rules have been applied and all the changes have been committed.  
-From now on, a developer can run the whole suite of refactorings without being overwhelmed by all the changes to review.
 
 ## News
 
 ### 2018-06-30 - v1.2.0 is out!
 
 Now AutoRefactor supports Java 5 -> Java 8 (not Java 9). AutoRefactor runs on Eclipse Mars and above.
-
-## Install
-
-#### From the Eclipse marketplace
-
-Drag to your running Eclipse workspace to install AutoRefactor: ![Drag to your running Eclipse workspace to install AutoRefactor][15]
-
-#### From AutoRefactor update site
-
-##### stable release
-
-* Go to `Menu` > `Help` > `Install New Software...`
-* Click the `Add...` button on the right
-* Enter "_AutoRefactor Releases_" in the `Name` field
-* Enter "_http://autorefactor.org/releases/_" in the `Location` field
-* Select `Programming Languages` > `AutoRefactor`
-* Click the `Next >` button at the bottom
-* Click the `Next >` button at the bottom
-* Accept the terms of the license agreement
-* Click the `Finish` button at the bottom.
-
-##### nightly (maybe unstable)
-
-For more adventurous users, nightlies (potentially unstable) are available at "_http://autorefactor.org/nightly/_".
 
 ## Contribute
 
