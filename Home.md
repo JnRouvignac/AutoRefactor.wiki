@@ -2,7 +2,7 @@
 
 # Automatically refactor entire code bases!
 
-**AutoRefactor is no longer planned to be released, it is planned to be [merged in Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=551614). So update your Eclipse or install the development version of AutoRefactor.**
+> **AutoRefactor is no longer planned to be released, it is planned to be [merged in Eclipse](https://bugs.eclipse.org/bugs/show_bug.cgi?id=551614). So update your Eclipse or install the development version of AutoRefactor.**
 
 ## About
 The AutoRefactor project delivers free software that automatically refactor code bases.
