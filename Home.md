@@ -43,7 +43,7 @@ The samples are extracted from the unit tests suite.
 
 AutoRefactor release is outdated so the current dev state is the best solution:
 
-1. Download [org.autorefactor.plugin.ui-1.3.0-SNAPSHOT.jar.txt](https://github.com/JnRouvignac/AutoRefactor/files/4494204/org.autorefactor.plugin.ui-1.3.0-SNAPSHOT.jar.txt) and [org.autorefactor.plugin-1.3.0-SNAPSHOT.jar.txt](https://github.com/JnRouvignac/AutoRefactor/files/4494205/org.autorefactor.plugin-1.3.0-SNAPSHOT.jar.txt)
+1. Download [org.autorefactor.plugin.ui-1.3.0-SNAPSHOT.jar.txt](https://github.com/JnRouvignac/AutoRefactor/files/4920626/org.autorefactor.plugin.ui-1.3.0-SNAPSHOT.jar.txt) and [org.autorefactor.plugin-1.3.0-SNAPSHOT.jar.txt](https://github.com/JnRouvignac/AutoRefactor/files/4920627/org.autorefactor.plugin-1.3.0-SNAPSHOT.jar.txt)
 1. Remove the `.txt` extension
 1. Put the files in your `eclipse/dropins` folder
 1. Launch Eclipse
