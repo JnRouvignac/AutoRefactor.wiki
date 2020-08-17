@@ -85,7 +85,7 @@ You can see which changes have been applied in the "[Git Perspective][9]" (git) 
 
 ### Best practices
 
-#### Choose the right moment
+#### Choose the right time
 * Wait for the frozen zones
 * Prefer the beginning of coding iteration
 * Cleanup the code before a review or a test
@@ -102,6 +102,13 @@ You can see which changes have been applied in the "[Git Perspective][9]" (git) 
 * Start to cleanup with the less dangerous rules; avoid the rules with "may change the behavior" in their description
 * Run the remaining rules; as most of the code has been cleaned up, it becomes easy to review
 * Reapply all the rules as some cleanups can become available after the previous cleanups
+
+You can also organize a weekly _cleanup-learning_. You choose a rule, you clean the code, you push and then you gather your team to explain the best practice the rule is related to. It will:
+* Improve your knowledge
+* Improve your code
+* Use the code as example
+* Avoid bad copy/paste from bad pattern
+* Ease any merge conflicts as people know exactly what have been changed
 
 Developers are responsible for what they commit.
 
