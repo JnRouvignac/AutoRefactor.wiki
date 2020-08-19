@@ -19,11 +19,11 @@ I decided I had spent too much time on manually doing these changes, so I tried 
 
 [Software rots][6], particularly if the developers in charge do not care enough. Software has to be nurtured like a [garden][7]. Other causes for software rot are:
 
-* developers lack of knowledge of the language in use and its features/idioms
-* developers habits coming from other languages (any C programmers around?)
-* new language features get added, but the code base lags behind
-* incomplete automatic changes are applied
-* short deadlines, lack of investment in the software, lack of stakeholder support for reducing the technical debt
+* Developers lack of knowledge of the language in use and its features/idioms When should you use `String`, `StringBuilder` and `StringBuffer`? I mean it. It's harder than you think.
+* Developers habits coming from other languages (any C programmers around?)
+* New language features get added, but the code base lags behind. It creates _orphan beliefs_
+* Incomplete automatic changes are applied
+* Short deadlines, lack of investment in the software, lack of stakeholder support for reducing the technical debt
 
 ## Goals
 
@@ -88,7 +88,8 @@ You can see which changes have been applied in the "[Git Perspective][9]" (git) 
 #### Choose the right time
 * Wait for the frozen zones
 * Prefer the beginning of coding iteration
-* Cleanup the code before a review or a test
+* Cleanup the code just before reviewing or testing
+* Cleanup the code before creating a branch
 
 #### Cleanup the right code
 * Start to cleanup test code
@@ -124,34 +125,11 @@ Now AutoRefactor supports Java 5 -> Java 8 (not Java 9). AutoRefactor runs on Ec
 
 How to [Contribute][16]
 
-## Support
-
-Please support this project if it was useful to you. Consider the alternative: how much would it cost you to manually fix all the code?
-
-Ideas:
-
-* Donate the amount of technical debt you saved by using AutoRefactor,
-* Donate 1$ per 10 lines of code removed,
-* ...
-
-Please contact me if you would like to sponsor a feature.
-
-## Community
-
-* Contribute refactoring ideas
-* Test new refactorings on mature code bases
-
-### Developers corner
-
-#### Easy hacks
-
-* Contribute new refactorings
-
 #### Ideas
 
-* Turn refactorings into proper [Eclipse extension points](http://help.eclipse.org/helios/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Freference%2Fextension-points%2Findex.html): [cleanups, save actions](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.jdt.doc.isv%2Fguide%2Fjdt_api_contributing_a_cleanup.htm) or quick fixes
 * [Pick an issue on GitHub](https://github.com/JnRouvignac/AutoRefactor/issues)
 * Develop automatic refactoring for other languages:
+    * [ESLint](https://eslint.org) for TypeScript, JavaScript...
     * C/C++ via the [Eclipse CDT DOM](http://help.eclipse.org/indigo/index.jsp?topic=%2Forg.eclipse.cdt.doc.isv%2Freference%2Fapi%2Forg%2Feclipse%2Fcdt%2Fcore%2Fdom%2Fast%2Fpackage-summary.html) or via [clang](http://clang.llvm.org/)
         * Note: [LLVM](http://llvm.org/) project provides [clang-modernize](http://clang.llvm.org/extra/clang-modernize.html) to refactor codebases to use modern constructs allowed by the much improved [C++11](http://en.wikipedia.org/wiki/C%2B%2B11) and [clang-tidy](http://clang.llvm.org/extra/clang-tidy.html) to detect and fix issues in C++ code bases.
     * PHP via the [Eclipse PDT DOM](http://eclipsesourcecode.appspot.com/jsrcs/org.eclipse.php.internal.core.compiler.ast.nodes.package.html)
