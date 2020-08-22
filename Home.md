@@ -89,7 +89,7 @@ You can see which changes have been applied in the "[Git Perspective][9]" (git) 
 * Wait for the frozen zones
 * Prefer the beginning of coding iteration
 * Cleanup the code just before reviewing or testing
-* Cleanup the code before creating a branch
+* Cleanup the code after creating a release branch or before creating an epic branch
 
 #### Cleanup the right code
 * Start to cleanup test code
